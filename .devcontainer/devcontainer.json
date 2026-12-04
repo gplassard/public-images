@@ -5,7 +5,7 @@
   "features": {
     "ghcr.io/devcontainers/features/node:1": {
       "version": "26.9.0",
-      "pnpmVersion": "12.17.0"
+      "pnpmVersion": "12.25.1"
     },
     "ghcr.io/devcontainers/features/sshd:1": {
       "version": "latest"
@@ -14,9 +14,13 @@
   "customizations": {
     "codespaces": {
       "repositories": {
+        "gplassard/projen-extensions": {
+          "permissions": {
+            "packages": "read"
+          }
+        },
         "gplassard/public-images": {
           "permissions": {
-            "packages": "read",
             "contents": "write"
           }
         }
