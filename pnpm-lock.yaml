@@ -9,25 +9,25 @@ importers:
   .:
     devDependencies:
       '@gplassard/projen-extensions':
-        specifier: ^0.1.99
-        version: 0.1.99(constructs@10.8.1)(projen@0.105.15(constructs@10.8.1))
+        specifier: ^0.1.103
+        version: 0.1.103(constructs@10.8.1)(projen@0.105.24(constructs@10.8.1))
       projen:
-        specifier: ^0.105.15
-        version: 0.105.15(constructs@10.8.1)
+        specifier: ^0.105.24
+        version: 0.105.24(constructs@10.8.1)
 
 packages:
 
-  '@gplassard/projen-extensions@0.1.99':
-    resolution: {integrity: sha512-BSSvTZ/ydfymkIMkUgc/3BeaStWcfKjQTziYKnqTkSEQde234ebrvyfrLL6FUZvuIaMiX7K3h6Ap8dim2AbQdg==, tarball: https://npm.pkg.github.com/download/@gplassard/projen-extensions/0.1.99/9f1d26604b39dc76c4a677aef1a59bf7a2aaa1e2}
+  '@gplassard/projen-extensions@0.1.103':
+    resolution: {integrity: sha512-f/w/Glxs99EA7qOhgW6fAmCxldumIaLN+hf6vqaEP/KnjR2MYiAgZg4BnIyiIv+KcYCDbK0cn1vN3I7nWmVSwA==, tarball: https://npm.pkg.github.com/download/@gplassard/projen-extensions/0.1.103/fac0c5576d339c2e4441b7b5759dd7a2d52dde16}
     peerDependencies:
       constructs: ^10.8.1
-      projen: ^0.103.27
+      projen: ^0.105.18
 
   constructs@10.8.1:
     resolution: {integrity: sha512-98yGXYyhePqPYh3cYu8nzBERmAhC0DONe3UD03okK0nehZ7hYP4wgZuf02a04+uOWxnTJ5Rpp5m0GRNpwyLGGA==}
 
-  projen@0.105.15:
-    resolution: {integrity: sha512-+vytWoAQ/X3LXNBQko2c4neKeGILnAENrPmPrb8p5r+/fEqBzNNx3bk7TkQtZZyluEd1xDx5ml2JbkububfUoA==}
+  projen@0.105.24:
+    resolution: {integrity: sha512-gFjPiT/2lWNp6zgViKv27NZnKSlwfJjnCADIJjQKY6zfbJ2NL7+ON8IRtYgHKF9ZW4zdR8H5whkTeC9T2MnTmw==}
     engines: {node: '>= 22.13.0'}
     hasBin: true
     peerDependencies:
@@ -51,13 +51,13 @@ packages:
 
 snapshots:
 
-  '@gplassard/projen-extensions@0.1.99(constructs@10.8.1)(projen@0.105.15(constructs@10.8.1))':
+  '@gplassard/projen-extensions@0.1.103(constructs@10.8.1)(projen@0.105.24(constructs@10.8.1))':
     dependencies:
       constructs: 10.8.1
-      projen: 0.105.15(constructs@10.8.1)
+      projen: 0.105.24(constructs@10.8.1)
 
   constructs@10.8.1: {}
 
-  projen@0.105.15(constructs@10.8.1):
+  projen@0.105.24(constructs@10.8.1):
     dependencies:
       constructs: 10.8.1
